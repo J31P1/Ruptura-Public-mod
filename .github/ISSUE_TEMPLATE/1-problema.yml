@@ -1,0 +1,45 @@
+name: Problema / Bug
+description: Algo quebrou, travou ou apareceu errado. / Something broke, froze or looks wrong.
+labels: [problema]
+body:
+  - type: textarea
+    id: relato
+    attributes:
+      label: O que aconteceu? / What happened?
+      description: Conte o que você estava fazendo e o que esperava ver. / Describe what you were doing and what you expected to see.
+    validations:
+      required: true
+  - type: input
+    id: versao
+    attributes:
+      label: Versão do Ruptura / Ruptura version
+      description: No Bunny Loader, abra Pacotes e toque no Ruptura. / In Bunny Loader, open Packages and tap Ruptura.
+    validations:
+      required: true
+  - type: input
+    id: celular
+    attributes:
+      label: Celular / Phone
+      description: Modelo e versão do Android. / Model and Android version.
+    validations:
+      required: true
+  - type: dropdown
+    id: onde
+    attributes:
+      label: Onde? / Where?
+      options:
+        - O jogo fecha sozinho / The game closes by itself
+        - Chefe ou inimigo / Boss or enemy
+        - Mundo, bioma ou dimensão / World, biome or dimension
+        - Item, armadura ou classe / Item, armor or class
+        - Menu ou tela / Menu or screen
+        - Texto ou tradução / Text or translation
+        - Jogando em grupo / Playing together
+        - Outro lugar / Somewhere else
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: Prints, relatório e outros pacotes / Screenshots, report and other packages
+      description: "Anexe os prints e diga que outros pacotes estão ligados. O jogo fechou? No Bunny Loader, vá em Config, Diagnóstico, Ver relatório, Copiar, e cole aqui. / Attach your screenshots and list the other packages you have on. Did the game close? In Bunny Loader, go to Settings, Diagnostics, View report, Copy, and paste it here."

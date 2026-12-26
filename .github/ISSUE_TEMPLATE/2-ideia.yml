@@ -1,0 +1,14 @@
+name: Ideia / Idea
+description: Algo que você gostaria de ver no Ruptura. / Something you would like to see in Ruptura.
+labels: [ideia]
+body:
+  - type: textarea
+    id: ideia
+    attributes:
+      label: Qual é a ideia? / What is the idea?
+    validations:
+      required: true
+  - type: textarea
+    id: motivo
+    attributes:
+      label: O que ela melhora no jogo? / What does it make better?
