@@ -12,7 +12,7 @@
 
 The buttons always download the newest version. What changed in each one is in [Releases](https://github.com/J31P1/Ruptura-Public-mod/releases) (in Portuguese).
 
-## How to install
+<picture><img src="imagens/titulos/how-to-install.png" height="41" align="top" alt="How to install"></picture>
 
 1. Install [Bunny Loader](https://github.com/JonataOliveiraa/Bunny-Loader) on Android.
 2. Download the two files above. The soundtrack is optional: without it, the game plays Terraria's own music.
@@ -30,7 +30,7 @@ Before you play:
 
 <img src="imagens/costura.png" width="100%" alt="">
 
-## On the phone
+<picture><img src="imagens/titulos/on-the-phone.png" height="48" align="top" alt="On the phone"></picture>
 
 <table>
 <tr>
@@ -47,7 +47,7 @@ Before you play:
 </tr>
 </table>
 
-## Bosses
+<picture><img src="imagens/titulos/bosses.png" height="41" align="top" alt="Bosses"></picture>
 
 <picture>
   <source media="(prefers-reduced-motion: reduce)" srcset="imagens/chefes.png">
@@ -63,71 +63,71 @@ Many of them also have an object in the world that calls them when it breaks. Th
 
 The **Hunger for Light** and the **Thread Storm** are events: they start on their own now and then, or when you use the **Candle in the Window** (Hunger for Light) or the **Cracked Bell** (Thread Storm).
 
-### Before hardmode
+<picture><img src="imagens/titulos/before-hardmode.png" height="30" align="top" alt="Before hardmode"></picture>
 
 | Boss | How to fight |
 |---|---|
-| <img src="imagens/icones/Ferromandibula.png" height="28" alt=""> **Rustjaw** | **Scrap Bait**: use anywhere, or dig up the Plate of Seals in the swamp |
-| <img src="imagens/icones/MariposaDaVelaMorta.png" height="28" alt=""> **Moth of the Dead Candle** | **Snuffed Candle**: use on the surface at night |
-| <img src="imagens/icones/EscaravelhoDasAreias.png" height="28" alt=""> **Scarab of Woven Sands** | **Scarab Egg**: use in the underground desert |
-| <img src="imagens/icones/CoroDeQuartzo.png" height="28" alt=""> **Quartz Choir** | **Quartz Bell**: use underground or in the caverns |
-| <img src="imagens/icones/LeviataDeCordas.png" height="28" alt=""> **String Leviathan** | **Stringed Hook**: use in the ocean |
-| <img src="imagens/icones/MaeDasMares.png" height="28" alt=""> **Mother of Still Tides** | **Eye of the Still Tide**: use underwater in the ocean by the beach, after the Eater of Worlds or the Brain of Cthulhu |
-| <img src="imagens/icones/Lanterneira.png" height="28" alt=""> **Lanternkeeper** | **Horned Lantern**: use in the Dungeon |
-| <img src="imagens/icones/PescadorDeLuz.png" height="28" alt=""> **Light Angler** | Arrives halfway through the Hunger for Light, or with the **Wax Hook**, after Skeletron |
-| <img src="imagens/icones/CeifadorDeVelas.png" height="28" alt=""> **Candle Reaper** | Arrives at the end of the Hunger for Light, or with the **Reaper's Wick** at night, after Skeletron |
-| <img src="imagens/icones/MatriarcaDaGeada.png" height="28" alt=""> **Mute Frost Matriarch** | **Crystal of Silence**: use in the snow, after Skeletron |
-| <img src="imagens/icones/SineiroAfogado.png" height="28" alt=""> **Drowned Bellringer** | **Sunken Bell**: use at the beach or in the Drowned Dream |
-| <img src="imagens/icones/AxolotlDoSono.png" height="28" alt=""> **Sleep Axolotl** | **Vigil Bell**: use in the arena of the Drowned Dream's sunken dungeon |
-| <img src="imagens/icones/CavaleiroDoLimiar.png" height="28" alt=""> **Threshold Knight** | **Threshold Lock**: use on the surface at night, after Skeletron |
+| <picture><img src="imagens/icones/Ferromandibula.png" height="28" alt=""></picture> **Rustjaw** | **Scrap Bait**: use anywhere, or dig up the Plate of Seals in the swamp |
+| <picture><img src="imagens/icones/MariposaDaVelaMorta.png" height="28" alt=""></picture> **Moth of the Dead Candle** | **Snuffed Candle**: use on the surface at night |
+| <picture><img src="imagens/icones/EscaravelhoDasAreias.png" height="28" alt=""></picture> **Scarab of Woven Sands** | **Scarab Egg**: use in the underground desert |
+| <picture><img src="imagens/icones/CoroDeQuartzo.png" height="28" alt=""></picture> **Quartz Choir** | **Quartz Bell**: use underground or in the caverns |
+| <picture><img src="imagens/icones/LeviataDeCordas.png" height="28" alt=""></picture> **String Leviathan** | **Stringed Hook**: use in the ocean |
+| <picture><img src="imagens/icones/MaeDasMares.png" height="28" alt=""></picture> **Mother of Still Tides** | **Eye of the Still Tide**: use underwater in the ocean by the beach, after the Eater of Worlds or the Brain of Cthulhu |
+| <picture><img src="imagens/icones/Lanterneira.png" height="28" alt=""></picture> **Lanternkeeper** | **Horned Lantern**: use in the Dungeon |
+| <picture><img src="imagens/icones/PescadorDeLuz.png" height="28" alt=""></picture> **Light Angler** | Arrives halfway through the Hunger for Light, or with the **Wax Hook**, after Skeletron |
+| <picture><img src="imagens/icones/CeifadorDeVelas.png" height="28" alt=""></picture> **Candle Reaper** | Arrives at the end of the Hunger for Light, or with the **Reaper's Wick** at night, after Skeletron |
+| <picture><img src="imagens/icones/MatriarcaDaGeada.png" height="28" alt=""></picture> **Mute Frost Matriarch** | **Crystal of Silence**: use in the snow, after Skeletron |
+| <picture><img src="imagens/icones/SineiroAfogado.png" height="28" alt=""></picture> **Drowned Bellringer** | **Sunken Bell**: use at the beach or in the Drowned Dream |
+| <picture><img src="imagens/icones/AxolotlDoSono.png" height="28" alt=""></picture> **Sleep Axolotl** | **Vigil Bell**: use in the arena of the Drowned Dream's sunken dungeon |
+| <picture><img src="imagens/icones/CavaleiroDoLimiar.png" height="28" alt=""></picture> **Threshold Knight** | **Threshold Lock**: use on the surface at night, after Skeletron |
 
-### Hardmode
-
-| Boss | How to fight |
-|---|---|
-| <img src="imagens/icones/RainhaEspelho.png" height="28" alt=""> **The Mirror Queen** | **Cracked Mirror**: use in the Hallow in hardmode |
-| <img src="imagens/icones/Capataz.png" height="28" alt=""> **Foreman** | **Shift Change Lever**: use in the Sunless Forge or in the caverns, in hardmode |
-| <img src="imagens/icones/CarcereiroDoVeu.png" height="28" alt=""> **The Veil Jailer** | **Shackle of Light**: use in the Dungeon after defeating a mechanical boss |
-| <img src="imagens/icones/HidraDeFuligem.png" height="28" alt=""> **Soot Hydra** | **Soot Egg**: use in the sky or in the Celestial Scar after defeating a mechanical boss |
-| <img src="imagens/icones/FerreiroCego.png" height="28" alt=""> **The Blind Smith** | **Blind Ember**: use in the Sunless Forge or the Underworld after the three mechanical bosses |
-| <img src="imagens/icones/ChagaBifronte.png" height="28" alt=""> **The Two-Faced Wound** | **Wound Medallion**: use in the Corruption or the Crimson, after the three mechanical bosses |
-| <img src="imagens/icones/DragaoDeEscoria.png" height="28" alt=""> **Slag Dragon** | **Boiler Ember**: use in the Slag Depths (or the Underworld), after the three mechanical bosses |
-| <img src="imagens/icones/RainhaMicelia.png" height="28" alt=""> **Mycelium Queen** | **Spore Crown**: use in a mushroom biome after the three mechanical bosses |
-| <img src="imagens/icones/ArautoDaCicatriz.png" height="28" alt=""> **Herald of the Scar** | **Herald's Medallion**: use in the sky or the Celestial Scar, after Plantera |
-| <img src="imagens/icones/EclipseVivo.png" height="28" alt=""> **The Living Eclipse** | **Eclipse Medallion**: use during a solar eclipse, after Plantera |
-| <img src="imagens/icones/GaiolaViva.png" height="28" alt=""> **Living Cage** | Arrives halfway through the Thread Storm, or with the **Cage Key**, after Plantera |
-| <img src="imagens/icones/TitaAcorrentado.png" height="28" alt=""> **Chained Titan** | Arrives at the end of the Thread Storm, or with the **Sky Shackle** in the arena of the Titan's Dungeon, after Plantera |
-| <img src="imagens/icones/SerpenteDeVidro.png" height="28" alt=""> **The Glass Serpent** | **Serpent Medallion**: use in the underground Hallow, after Plantera |
-| <img src="imagens/icones/ColossoPetrificado.png" height="28" alt=""> **Petrified Colossus** | **Colossus Medallion**: use in the Petrified Forest, after Golem |
-| <img src="imagens/icones/AlmiranteAfogado.png" height="28" alt=""> **The Drowned Admiral** | **Admiral's Medallion**: use at the beach, after Golem and a Pirate Invasion |
-| <img src="imagens/icones/EngrenagemPrimeva.png" height="28" alt=""> **The Primeval Gear** | **Gear Medallion**: use in the Gear Chamber at the bottom of the Sunless Forge (or in the Underworld), after the Petrified Colossus |
-| <img src="imagens/icones/EstrelaDevoradora.png" height="28" alt=""> **The Devouring Star** | **Bitten Star**: use high in the sky or in the Celestial Scar, after the Lunatic Cultist |
-
-### After the Moon Lord
+<picture><img src="imagens/titulos/hardmode.png" height="30" align="top" alt="Hardmode"></picture>
 
 | Boss | How to fight |
 |---|---|
-| <img src="imagens/icones/SenhorDaLuaRestaurado.png" height="28" alt=""> **Restored Moon Lord** | Rises when the Moon Lord's core dies. At 10% life the moon starts to fall: finish him before it lands |
-| <img src="imagens/icones/Fiandeiros.png" height="28" alt=""> **The Spinners** | **Twin Spindle**: use in the Empty Loom, after the Moon Lord |
-| <img src="imagens/icones/JuizSemFio.png" height="28" alt=""> **The Threadless Judge** | **Porcelain Summons**: use in the Empty Loom, after The Spinners |
-| <img src="imagens/icones/FenixDesfiada.png" height="28" alt=""> **The Unraveled Phoenix** | Talk to her in the Underside Nest, in the Empty Loom, after The Threadless Judge. To fight again, use the **Ash of the First World** there |
-| <img src="imagens/icones/TeceloaSemRosto.png" height="28" alt=""> **The Faceless Weaver** | Talk to her in the middle hall of the Empty Loom, or use **Ilvane's Face** there, after The Threadless Judge and The Unraveled Phoenix |
-| <img src="imagens/icones/PrimeiroFio.png" height="28" alt=""> **The First Thread** | **End of the First Thread**: use in the Empty Loom, after The Faceless Weaver |
+| <picture><img src="imagens/icones/RainhaEspelho.png" height="28" alt=""></picture> **The Mirror Queen** | **Cracked Mirror**: use in the Hallow in hardmode |
+| <picture><img src="imagens/icones/Capataz.png" height="28" alt=""></picture> **Foreman** | **Shift Change Lever**: use in the Sunless Forge or in the caverns, in hardmode |
+| <picture><img src="imagens/icones/CarcereiroDoVeu.png" height="28" alt=""></picture> **The Veil Jailer** | **Shackle of Light**: use in the Dungeon after defeating a mechanical boss |
+| <picture><img src="imagens/icones/HidraDeFuligem.png" height="28" alt=""></picture> **Soot Hydra** | **Soot Egg**: use in the sky or in the Celestial Scar after defeating a mechanical boss |
+| <picture><img src="imagens/icones/FerreiroCego.png" height="28" alt=""></picture> **The Blind Smith** | **Blind Ember**: use in the Sunless Forge or the Underworld after the three mechanical bosses |
+| <picture><img src="imagens/icones/ChagaBifronte.png" height="28" alt=""></picture> **The Two-Faced Wound** | **Wound Medallion**: use in the Corruption or the Crimson, after the three mechanical bosses |
+| <picture><img src="imagens/icones/DragaoDeEscoria.png" height="28" alt=""></picture> **Slag Dragon** | **Boiler Ember**: use in the Slag Depths (or the Underworld), after the three mechanical bosses |
+| <picture><img src="imagens/icones/RainhaMicelia.png" height="28" alt=""></picture> **Mycelium Queen** | **Spore Crown**: use in a mushroom biome after the three mechanical bosses |
+| <picture><img src="imagens/icones/ArautoDaCicatriz.png" height="28" alt=""></picture> **Herald of the Scar** | **Herald's Medallion**: use in the sky or the Celestial Scar, after Plantera |
+| <picture><img src="imagens/icones/EclipseVivo.png" height="28" alt=""></picture> **The Living Eclipse** | **Eclipse Medallion**: use during a solar eclipse, after Plantera |
+| <picture><img src="imagens/icones/GaiolaViva.png" height="28" alt=""></picture> **Living Cage** | Arrives halfway through the Thread Storm, or with the **Cage Key**, after Plantera |
+| <picture><img src="imagens/icones/TitaAcorrentado.png" height="28" alt=""></picture> **Chained Titan** | Arrives at the end of the Thread Storm, or with the **Sky Shackle** in the arena of the Titan's Dungeon, after Plantera |
+| <picture><img src="imagens/icones/SerpenteDeVidro.png" height="28" alt=""></picture> **The Glass Serpent** | **Serpent Medallion**: use in the underground Hallow, after Plantera |
+| <picture><img src="imagens/icones/ColossoPetrificado.png" height="28" alt=""></picture> **Petrified Colossus** | **Colossus Medallion**: use in the Petrified Forest, after Golem |
+| <picture><img src="imagens/icones/AlmiranteAfogado.png" height="28" alt=""></picture> **The Drowned Admiral** | **Admiral's Medallion**: use at the beach, after Golem and a Pirate Invasion |
+| <picture><img src="imagens/icones/EngrenagemPrimeva.png" height="28" alt=""></picture> **The Primeval Gear** | **Gear Medallion**: use in the Gear Chamber at the bottom of the Sunless Forge (or in the Underworld), after the Petrified Colossus |
+| <picture><img src="imagens/icones/EstrelaDevoradora.png" height="28" alt=""></picture> **The Devouring Star** | **Bitten Star**: use high in the sky or in the Celestial Scar, after the Lunatic Cultist |
+
+<picture><img src="imagens/titulos/after-the-moon-lord.png" height="30" align="top" alt="After the Moon Lord"></picture>
+
+| Boss | How to fight |
+|---|---|
+| <picture><img src="imagens/icones/SenhorDaLuaRestaurado.png" height="28" alt=""></picture> **Restored Moon Lord** | Rises when the Moon Lord's core dies. At 10% life the moon starts to fall: finish him before it lands |
+| <picture><img src="imagens/icones/Fiandeiros.png" height="28" alt=""></picture> **The Spinners** | **Twin Spindle**: use in the Empty Loom, after the Moon Lord |
+| <picture><img src="imagens/icones/JuizSemFio.png" height="28" alt=""></picture> **The Threadless Judge** | **Porcelain Summons**: use in the Empty Loom, after The Spinners |
+| <picture><img src="imagens/icones/FenixDesfiada.png" height="28" alt=""></picture> **The Unraveled Phoenix** | Talk to her in the Underside Nest, in the Empty Loom, after The Threadless Judge. To fight again, use the **Ash of the First World** there |
+| <picture><img src="imagens/icones/TeceloaSemRosto.png" height="28" alt=""></picture> **The Faceless Weaver** | Talk to her in the middle hall of the Empty Loom, or use **Ilvane's Face** there, after The Threadless Judge and The Unraveled Phoenix |
+| <picture><img src="imagens/icones/PrimeiroFio.png" height="28" alt=""></picture> **The First Thread** | **End of the First Thread**: use in the Empty Loom, after The Faceless Weaver |
 
 After the last one, the **Spool of Memories** starts the **Memory Rush**: 49 bosses, one after another, strengthened to match Apex weapons, with a rest every ten that saves the rush.
 
 </details>
 
-## Classes
+<picture><img src="imagens/titulos/classes.png" height="41" align="top" alt="Classes"></picture>
 
 <table>
-<tr><td width="72" align="center"><img src="imagens/icones/ApicePaladino.png" height="44" alt=""></td><td><b>Paladin</b><br>Hammers, heavy swords and hand shields. Parrying a hit fills Faith, which unleashes Judgment.</td></tr>
-<tr><td width="72" align="center"><img src="imagens/icones/ApiceLadino.png" height="44" alt=""></td><td><b>Rogue</b><br>Knives, chakrams, shuriken, javelins and throwing flasks. Every hit fills Momentum. When full, the next throw fans out.</td></tr>
-<tr><td width="72" align="center"><img src="imagens/icones/ApiceBruxo.png" height="44" alt=""></td><td><b>Warlock</b><br>Tomes, totems and staves that spend Anima, and talismans that spend your own life. Their spells curse the target.</td></tr>
-<tr><td width="72" align="center"><img src="imagens/icones/ApiceNecromante.png" height="44" alt=""></td><td><b>Necromancer</b><br>Scythes, bone staves and grimoires. Souls raise the enemies you killed to fight by your side.</td></tr>
+<tr><td width="72" align="center"><picture><img src="imagens/icones/ApicePaladino.png" height="44" alt=""></picture></td><td><picture><img src="imagens/titulos/paladin.png" height="22" align="top" alt="Paladin"></picture><br>Hammers, heavy swords and hand shields. Parrying a hit fills Faith, which unleashes Judgment.</td></tr>
+<tr><td width="72" align="center"><picture><img src="imagens/icones/ApiceLadino.png" height="44" alt=""></picture></td><td><picture><img src="imagens/titulos/rogue.png" height="28" align="top" alt="Rogue"></picture><br>Knives, chakrams, shuriken, javelins and throwing flasks. Every hit fills Momentum. When full, the next throw fans out.</td></tr>
+<tr><td width="72" align="center"><picture><img src="imagens/icones/ApiceBruxo.png" height="44" alt=""></picture></td><td><picture><img src="imagens/titulos/warlock.png" height="23" align="top" alt="Warlock"></picture><br>Tomes, totems and staves that spend Anima, and talismans that spend your own life. Their spells curse the target.</td></tr>
+<tr><td width="72" align="center"><picture><img src="imagens/icones/ApiceNecromante.png" height="44" alt=""></picture></td><td><picture><img src="imagens/titulos/necromancer.png" height="22" align="top" alt="Necromancer"></picture><br>Scythes, bone staves and grimoires. Souls raise the enemies you killed to fight by your side.</td></tr>
 </table>
 
-## Dimensions
+<picture><img src="imagens/titulos/dimensions.png" height="41" align="top" alt="Dimensions"></picture>
 
 Each one opens at a temple in the sky: read its book near the altar and use the key on the rift that appears.
 
@@ -141,11 +141,11 @@ The whole game, books and dialogue included, is in Portuguese, English, Spanish,
 
 <img src="imagens/costura.png" width="100%" alt="">
 
-## Found a problem or had an idea?
+<picture><img src="imagens/titulos/problems-and-ideas.png" height="41" align="top" alt="Problems and ideas"></picture>
 
-[Write it here](https://github.com/J31P1/Ruptura-Public-mod/issues/new/choose). Include your Ruptura version, your phone model and what you were doing. A screenshot helps.
+Found a bug or thought of something new? [Write it here](https://github.com/J31P1/Ruptura-Public-mod/issues/new/choose). Include your Ruptura version, your phone model and what you were doing. A screenshot helps.
 
-## Credits
+<picture><img src="imagens/titulos/credits.png" height="41" align="top" alt="Credits"></picture>
 
 Ruptura belongs to **J31P1**. The official download is only on this page: don't redistribute the mod or publish modified copies without permission ([license](LICENSE.md)).
 
