@@ -9,8 +9,11 @@
 
 <a href="https://github.com/J31P1/Ruptura-Public-mod/releases/latest/download/Ruptura.bl"><img src="imagens/baixar-mod.en.png" height="48" alt="Download the mod"></a>
 <a href="https://github.com/J31P1/Ruptura-Public-mod/releases/latest/download/RupturaMusica.bl"><img src="imagens/baixar-trilha.en.png" height="48" alt="Download the soundtrack"></a>
+<a href="https://github.com/J31P1/Ruptura-Public-mod/raw/main/manual/progression-manual.pdf"><img src="imagens/baixar-manual.en.png" height="48" alt="Download the manual"></a>
 
 The buttons always download the newest version. What changed in each one is in [Releases](https://github.com/J31P1/Ruptura-Public-mod/releases) (in Portuguese).
+
+The **manual** is an illustrated PDF, made to read on your phone. It takes you from the first day to the last boss, in the right order and for all eight classes. From chapter 9 on, it shows the end of the story.
 
 <picture><img src="imagens/titulos/how-to-install.png" height="41" align="top" alt="How to install"></picture>
 

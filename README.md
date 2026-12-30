@@ -9,8 +9,11 @@ O **Ruptura** é um mod para Terraria no celular, feito para o [Bunny Loader](ht
 
 <a href="https://github.com/J31P1/Ruptura-Public-mod/releases/latest/download/Ruptura.bl"><img src="imagens/baixar-mod.pt.png" height="48" alt="Baixar o mod"></a>
 <a href="https://github.com/J31P1/Ruptura-Public-mod/releases/latest/download/RupturaMusica.bl"><img src="imagens/baixar-trilha.pt.png" height="48" alt="Baixar a trilha sonora"></a>
+<a href="https://github.com/J31P1/Ruptura-Public-mod/raw/main/manual/manual-da-progressao.pdf"><img src="imagens/baixar-manual.pt.png" height="48" alt="Baixar o manual"></a>
 
 Os botões baixam sempre a versão mais nova. O que mudou em cada uma está em [Releases](https://github.com/J31P1/Ruptura-Public-mod/releases).
+
+O **manual** é um PDF ilustrado, feito para ler no celular. Ele leva você do primeiro dia ao último chefe, na ordem certa e para as oito classes. Do capítulo 9 em diante, ele mostra o fim da história.
 
 <picture><img src="imagens/titulos/como-instalar.png" height="41" align="top" alt="Como instalar"></picture>
 
