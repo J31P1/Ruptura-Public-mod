@@ -15,6 +15,8 @@ Os botões baixam sempre a versão mais nova. O que mudou nela está em [Release
 
 O **manual** é um PDF ilustrado, feito para ler no celular. Ele leva você do primeiro dia ao último chefe, na ordem certa e para as oito classes. Do capítulo 9 em diante, ele mostra o fim da história.
 
+Também em: [English](https://github.com/J31P1/Ruptura-Public-mod/raw/main/manual/progression-manual.pdf), [Español](https://github.com/J31P1/Ruptura-Public-mod/raw/main/manual/manual-es.pdf), [简体中文](https://github.com/J31P1/Ruptura-Public-mod/raw/main/manual/manual-zh-Hans.pdf), [繁體中文](https://github.com/J31P1/Ruptura-Public-mod/raw/main/manual/manual-zh-Hant.pdf), [日本語](https://github.com/J31P1/Ruptura-Public-mod/raw/main/manual/manual-ja.pdf), [한국어](https://github.com/J31P1/Ruptura-Public-mod/raw/main/manual/manual-ko.pdf).
+
 <picture><img src="imagens/titulos/como-instalar.png" height="41" align="top" alt="Como instalar"></picture>
 
 1. Instale o [Bunny Loader](https://github.com/JonataOliveiraa/Bunny-Loader) no Android.
