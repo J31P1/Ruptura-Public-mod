@@ -5,13 +5,13 @@
 
 [Português](README.md) | **English**
 
-**Ruptura** is a mod for Terraria on phones, made for [Bunny Loader](https://github.com/JonataOliveiraa/Bunny-Loader). The sky tears open, and on the other side someone is stitching a new world over yours. It has **36 bosses** with phases, dialogue and minions, **three dimensions**, **four classes** and thousands of items, from the first day until after the Moon Lord.
+**Ruptura** is a mod for Terraria on phones, made for [Bunny Loader](https://github.com/JonataOliveiraa/Bunny-Loader). The sky tears open, and on the other side someone is stitching a new world over yours. It has **37 bosses** with phases, dialogue and minions, **three dimensions**, **four classes** and thousands of items, from the first day until after the Moon Lord.
 
 <a href="https://github.com/J31P1/Ruptura-Public-mod/releases/latest/download/Ruptura.bl"><img src="imagens/baixar-mod.en.png" height="48" alt="Download the mod"></a>
 <a href="https://github.com/J31P1/Ruptura-Public-mod/releases/latest/download/RupturaMusica.bl"><img src="imagens/baixar-trilha.en.png" height="48" alt="Download the soundtrack"></a>
 <a href="https://github.com/J31P1/Ruptura-Public-mod/raw/main/manual/progression-manual.pdf"><img src="imagens/baixar-manual.en.png" height="48" alt="Download the manual"></a>
 
-The buttons always download the newest version. What changed in each one is in [Releases](https://github.com/J31P1/Ruptura-Public-mod/releases) (in Portuguese).
+The buttons always download the newest version. What changed in it is in [Releases](https://github.com/J31P1/Ruptura-Public-mod/releases) (in Portuguese).
 
 The **manual** is an illustrated PDF, made to read on your phone. It takes you from the first day to the last boss, in the right order and for all eight classes. From chapter 9 on, it shows the end of the story.
 
@@ -88,8 +88,9 @@ The **Hunger for Light** and the **Thread Storm** are events: they start on thei
 
 | Boss | How to fight |
 |---|---|
-| <picture><img src="imagens/icones/RainhaEspelho.png" height="28" alt=""></picture> **The Mirror Queen** | **Cracked Mirror**: use in the Hallow in hardmode |
-| <picture><img src="imagens/icones/Capataz.png" height="28" alt=""></picture> **Foreman** | **Shift Change Lever**: use in the Sunless Forge or in the caverns, in hardmode |
+| <picture><img src="imagens/icones/BainhaDosEsquecidos.png" height="28" alt=""></picture> **Hem of the Forgotten** | **Loose End**: use in the Underworld, in hardmode |
+| <picture><img src="imagens/icones/RainhaEspelho.png" height="28" alt=""></picture> **The Mirror Queen** | **Cracked Mirror**: use in the Hallow, after the Hem of the Forgotten |
+| <picture><img src="imagens/icones/Capataz.png" height="28" alt=""></picture> **Foreman** | **Shift Change Lever**: use in the Sunless Forge or in the caverns, after the Hem of the Forgotten |
 | <picture><img src="imagens/icones/CarcereiroDoVeu.png" height="28" alt=""></picture> **The Veil Jailer** | **Shackle of Light**: use in the Dungeon after defeating a mechanical boss |
 | <picture><img src="imagens/icones/HidraDeFuligem.png" height="28" alt=""></picture> **Soot Hydra** | **Soot Egg**: use in the sky or in the Celestial Scar after defeating a mechanical boss |
 | <picture><img src="imagens/icones/FerreiroCego.png" height="28" alt=""></picture> **The Blind Smith** | **Blind Ember**: use in the Sunless Forge or the Underworld after the three mechanical bosses |
@@ -147,6 +148,8 @@ The whole game, books and dialogue included, is in Portuguese, English, Spanish,
 <picture><img src="imagens/titulos/problems-and-ideas.png" height="41" align="top" alt="Problems and ideas"></picture>
 
 Found a bug or thought of something new? [Write it here](https://github.com/J31P1/Ruptura-Public-mod/issues/new/choose). Include your Ruptura version, your phone model and what you were doing. A screenshot helps.
+
+Questions, ideas or someone to play with: [official Discord server](https://discord.gg/9rFswaJrUN).
 
 <picture><img src="imagens/titulos/credits.png" height="41" align="top" alt="Credits"></picture>
 

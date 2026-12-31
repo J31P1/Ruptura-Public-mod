@@ -5,13 +5,13 @@
 
 **Português** | [English](README.en.md)
 
-O **Ruptura** é um mod para Terraria no celular, feito para o [Bunny Loader](https://github.com/JonataOliveiraa/Bunny-Loader). O céu rasga, e do outro lado alguém está costurando um mundo novo por cima do seu. São **36 chefes** com fases, falas e lacaios, **três dimensões**, **quatro classes** e milhares de itens, do primeiro dia até depois do Senhor da Lua.
+O **Ruptura** é um mod para Terraria no celular, feito para o [Bunny Loader](https://github.com/JonataOliveiraa/Bunny-Loader). O céu rasga, e do outro lado alguém está costurando um mundo novo por cima do seu. São **37 chefes** com fases, falas e lacaios, **três dimensões**, **quatro classes** e milhares de itens, do primeiro dia até depois do Senhor da Lua.
 
 <a href="https://github.com/J31P1/Ruptura-Public-mod/releases/latest/download/Ruptura.bl"><img src="imagens/baixar-mod.pt.png" height="48" alt="Baixar o mod"></a>
 <a href="https://github.com/J31P1/Ruptura-Public-mod/releases/latest/download/RupturaMusica.bl"><img src="imagens/baixar-trilha.pt.png" height="48" alt="Baixar a trilha sonora"></a>
 <a href="https://github.com/J31P1/Ruptura-Public-mod/raw/main/manual/manual-da-progressao.pdf"><img src="imagens/baixar-manual.pt.png" height="48" alt="Baixar o manual"></a>
 
-Os botões baixam sempre a versão mais nova. O que mudou em cada uma está em [Releases](https://github.com/J31P1/Ruptura-Public-mod/releases).
+Os botões baixam sempre a versão mais nova. O que mudou nela está em [Releases](https://github.com/J31P1/Ruptura-Public-mod/releases).
 
 O **manual** é um PDF ilustrado, feito para ler no celular. Ele leva você do primeiro dia ao último chefe, na ordem certa e para as oito classes. Do capítulo 9 em diante, ele mostra o fim da história.
 
@@ -88,8 +88,9 @@ A **Fome de Luz** e a **Tempestade de Fios** são eventos: começam sozinhas de 
 
 | Chefe | Como enfrentar |
 |---|---|
-| <picture><img src="imagens/icones/RainhaEspelho.png" height="28" alt=""></picture> **A Rainha Espelho** | **Espelho Rachado**: use no Sagrado, no Modo Difícil |
-| <picture><img src="imagens/icones/Capataz.png" height="28" alt=""></picture> **Capataz** | **Alavanca de Troca de Turno**: use na Forja Sem Sol ou nas cavernas, no Modo Difícil |
+| <picture><img src="imagens/icones/BainhaDosEsquecidos.png" height="28" alt=""></picture> **Bainha dos Esquecidos** | **Ponta Solta**: use no Submundo, no Modo Difícil |
+| <picture><img src="imagens/icones/RainhaEspelho.png" height="28" alt=""></picture> **A Rainha Espelho** | **Espelho Rachado**: use no Sagrado, depois da Bainha dos Esquecidos |
+| <picture><img src="imagens/icones/Capataz.png" height="28" alt=""></picture> **Capataz** | **Alavanca de Troca de Turno**: use na Forja Sem Sol ou nas cavernas, depois da Bainha dos Esquecidos |
 | <picture><img src="imagens/icones/CarcereiroDoVeu.png" height="28" alt=""></picture> **O Carcereiro do Véu** | **Algema de Luz**: use no Calabouço, depois de derrotar um chefe mecânico |
 | <picture><img src="imagens/icones/HidraDeFuligem.png" height="28" alt=""></picture> **Hidra de Fuligem** | **Ovo de Fuligem**: use no céu ou na Cicatriz Celeste, depois de derrotar um chefe mecânico |
 | <picture><img src="imagens/icones/FerreiroCego.png" height="28" alt=""></picture> **O Ferreiro Cego** | **Brasa Cega**: use na Forja Sem Sol ou no Submundo, depois dos três chefes mecânicos |
@@ -147,6 +148,8 @@ O jogo inteiro, com os livros e as falas, está em português, inglês, espanhol
 <picture><img src="imagens/titulos/problemas-e-ideias.png" height="41" align="top" alt="Problemas e ideias"></picture>
 
 Achou um erro ou pensou em algo novo? [Escreva aqui](https://github.com/J31P1/Ruptura-Public-mod/issues/new/choose). Diga a versão do Ruptura, o modelo do celular e o que você estava fazendo. Se der, mande um print.
+
+Dúvidas, ideias ou gente para jogar junto: [servidor oficial no Discord](https://discord.gg/9rFswaJrUN).
 
 <picture><img src="imagens/titulos/creditos.png" height="41" align="top" alt="Créditos"></picture>
 
